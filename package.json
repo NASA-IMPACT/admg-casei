@@ -118,10 +118,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/NASA-IMPACT/admg-casei"
+    "url": "https://github.com/team-odsi/admg-casei"
   },
   "bugs": {
-    "url": "https://github.com/NASA-IMPACT/admg-casei/issues"
+    "url": "https://github.com/team-odsi/admg-casei/issues"
   },
   "resolutions": {
     "playwright": "1.65.0"
